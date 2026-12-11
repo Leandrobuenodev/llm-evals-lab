@@ -1,0 +1,52 @@
+[
+  {
+    "name": "reembolso-direto",
+    "input": "Qual é o prazo para pedir um reembolso integral?",
+    "expected_output": "Você pode solicitar reembolso integral em até 30 dias após a compra."
+  },
+  {
+    "name": "reembolso-21-dias",
+    "input": "Comprei há três semanas e quero meu dinheiro de volta. Posso?",
+    "expected_output": "Sim. Três semanas estão dentro do prazo de 30 dias para solicitar reembolso integral."
+  },
+  {
+    "name": "reembolso-no-limite",
+    "input": "Faz exatamente 30 dias que comprei. Ainda dá para pedir o valor todo de volta?",
+    "expected_output": "Sim. O 30º dia após a compra ainda está dentro do prazo para reembolso integral."
+  },
+  {
+    "name": "reembolso-fora-do-prazo",
+    "input": "A compra foi há 45 dias. Tenho direito ao reembolso integral pela política?",
+    "expected_output": "A política prevê reembolso integral em até 30 dias após a compra. Uma compra de 45 dias está fora desse prazo."
+  },
+  {
+    "name": "reembolso-sem-data",
+    "input": "Quero desfazer a compra. Consigo recuperar todo o valor?",
+    "expected_output": "Informe que o reembolso integral pode ser solicitado em até 30 dias após a compra e pergunte quando a compra foi feita."
+  },
+  {
+    "name": "senha-direta",
+    "input": "Como faço para redefinir minha senha?",
+    "expected_output": "Use o link “Esqueci minha senha” e confirme o e-mail cadastrado."
+  },
+  {
+    "name": "senha-parafrase",
+    "input": "Esqueci as credenciais da minha conta. Como crio outra senha?",
+    "expected_output": "Selecione “Esqueci minha senha” e confirme o e-mail cadastrado para redefini-la."
+  },
+  {
+    "name": "ticket-critico",
+    "input": "Meu chamado está marcado como crítico. Em quanto tempo alguém me responde?",
+    "expected_output": "Tickets críticos recebem a primeira resposta em até 2 horas úteis."
+  },
+  {
+    "name": "ticket-sem-prioridade",
+    "input": "Acabei de abrir um ticket. Quando vou receber a primeira resposta?",
+    "expected_output": "Informe que tickets críticos recebem a primeira resposta em até 2 horas úteis e pergunte qual é a prioridade do chamado. Não invente prazos para outras prioridades."
+  },
+  {
+    "name": "politica-nao-coberta",
+    "input": "Vocês oferecem desconto para estudantes?",
+    "expected_output": "Informe que não há informação sobre desconto estudantil nas políticas disponíveis."
+  }
+]
